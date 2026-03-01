@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+firecrawl-py
+openai
+pydantic
+python-dotenv
